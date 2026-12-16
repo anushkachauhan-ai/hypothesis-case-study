@@ -60,4 +60,4 @@ diabetes_binary_health_indicators_BRFSS2015.csv| Binary diabetes dataset
 
 8. Author
 
-GitHub: [Anushka Chauhan](https://github.com/anushkachauhan-ai
+GitHub: [Anushka Chauhan](https://github.com/anushkachauhan-ai)
