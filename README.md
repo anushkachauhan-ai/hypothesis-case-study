@@ -1,28 +1,23 @@
-Diabetes Health Indicators – Hypothesis Testing Case Study
+Diabetes Health Indicators – Hypothesis Testing
 
 1. Project Overview
 
-This project focuses on exploring diabetes health indicators and performing statistical analysis using Python.
+This project explores diabetes health indicators using Python and statistical hypothesis testing to identify relationships between diabetes and various health factors.
 
-The objective is to understand relationships between health-related factors and diabetes status through data analysis and hypothesis testing.
+2. Objectives
 
-2. Project Objectives
+- Analyze diabetes-related health indicators.
+- Perform statistical hypothesis testing.
+- Identify relationships between health factors and diabetes.
+- Interpret statistical results.
 
-- Explore diabetes-related health indicators.
-- Perform data analysis using Python.
-- Apply statistical hypothesis testing.
-- Analyze relationships between health indicators and diabetes status.
-- Interpret statistical findings.
+3. Datasets
 
-3. Dataset Description
+The project includes three datasets:
 
-This project includes three CSV datasets:
-
-1. "diabetes_012_health_indicators_BRFSS2015.csv"
-2. "diabetes_binary_5050split_health_indicators_BRFSS2015.csv"
-3. "diabetes_binary_health_indicators_BRFSS2015.csv"
-
-These datasets contain health indicators related to diabetes.
+- "diabetes_012_health_indicators_BRFSS2015.csv"
+- "diabetes_binary_5050split_health_indicators_BRFSS2015.csv"
+- "diabetes_binary_health_indicators_BRFSS2015.csv"
 
 4. Tools & Technologies
 
@@ -30,34 +25,37 @@ These datasets contain health indicators related to diabetes.
 - Jupyter Notebook
 - Pandas
 - NumPy
-- Matplotlib
-- Seaborn
-- Statistical Analysis
+- SciPy
 
-5. Methodology
+5. Statistical Methods
 
-- Data loading and exploration
-- Data understanding and preprocessing
-- Exploratory Data Analysis (EDA)
-- Hypothesis formulation
-- Statistical hypothesis testing
-- Interpretation of results
+- Independent T-Test: Comparing BMI between diabetic and non-diabetic individuals.
+- Chi-Square Test: Analyzing associations of HighBP, HighChol and PhysicalActivity with diabetes.
+- One-Way ANOVA: Comparing BMI across age groups.
 
-6. Project Files
+6. Key Results
 
-File| Description
-hypothesis testing case study.ipynb| Main Jupyter Notebook
-diabetes_012_health_indicators_BRFSS2015.csv| Diabetes health indicators dataset
-diabetes_binary_5050split_health_indicators_BRFSS2015.csv| Binary diabetes dataset
-diabetes_binary_health_indicators_BRFSS2015.csv| Binary diabetes dataset
+The analysis found statistically significant differences or associations in the following comparisons:
 
-7. Key Learnings
+- BMI and diabetes status.
+- High blood pressure and diabetes.
+- High cholesterol and diabetes.
+- Physical activity and diabetes.
+- BMI across age groups.
 
-- Understanding health-related datasets.
-- Performing statistical analysis using Python.
-- Applying hypothesis testing concepts.
-- Interpreting data-driven findings.
+An additional BMI comparison had a p-value of 0.1917, so the null hypothesis was not rejected at the 5% significance level.
 
-8. Author
+7. Conclusion
 
-GitHub: [Anushka Chauhan](https://github.com/anushkachauhan-ai)
+The analysis identified statistical relationships between diabetes status and several health indicators. This project demonstrates the application of hypothesis testing to real-world health data. However, statistical association does not establish causation.
+
+8. Limitations
+
+- Analysis was performed on a sample of 2,000 observations.
+- The first 2,000 rows were selected, which may introduce sampling bias.
+
+9. Author
+
+Anushka Chauhan
+
+GitHub: "Anushka Chauhan" (https://github.com/anushkachauhan-ai)
